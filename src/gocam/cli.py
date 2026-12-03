@@ -11,12 +11,11 @@ import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from enum import Enum
 from pathlib import Path
-from typing import Iterable, List, Optional
+from typing import Annotated, Iterable, List, Literal, Optional
 from urllib.request import urlretrieve
 
 import typer
 import yaml
-from typing_extensions import Annotated, Literal
 
 from gocam import __version__
 from gocam.datamodel import Model

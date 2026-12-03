@@ -10,7 +10,7 @@ published models in the [GO-CAM browser](https://geneontology.org/go-cam).
 
 ## Installation
 
-Install `gocam` from PyPI:
+Install `gocam` from PyPI (requires Python 3.11 or newer; tested on 3.11 through 3.14):
 
 ```bash
 pip install gocam
