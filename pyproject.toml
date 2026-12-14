@@ -57,7 +57,7 @@ dev = [
     "pytest>=8.2.2,<10",
     "requests-mock>=1.12.1,<2",
     "ruff==0.17.6",
-    "ty==0.0.111",
+    "ty==1.0.0",
 ]
 # Installs all optional dependencies by default in development environments. Use
 # `--no-group all-extras` to sync the development tools without the extras, or
